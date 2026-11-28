@@ -1,0 +1,19 @@
+{
+  "patterns": [
+    {
+      "regex": "(^|/)(\\.nomedia|\\.hidden|\\.cache)/",
+      "severity": "low",
+      "reason": "Hidden or cache-like path"
+    },
+    {
+      "regex": "(^|/)(payload|dropper|inject|stealer|rat|keylogger|cryptominer)[^/]*",
+      "severity": "high",
+      "reason": "Name resembles a common malware component (name alone is not proof)"
+    },
+    {
+      "regex": "\\.(so|dex|jar|sh|js|py|bin)$",
+      "severity": "info",
+      "reason": "Executable or script-like component; inspect context"
+    }
+  ]
+}

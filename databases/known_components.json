@@ -1,0 +1,9 @@
+{
+  "components": {
+    "com.google.android.gms": "Google Play services namespace (legitimate use is common)",
+    "androidx.": "AndroidX library namespace",
+    "kotlin.": "Kotlin runtime/library namespace",
+    "okhttp3.": "OkHttp networking library namespace"
+  },
+  "note": "Namespace matches are hints only and do not establish publisher authenticity."
+}

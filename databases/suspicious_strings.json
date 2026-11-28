@@ -1,0 +1,39 @@
+{
+  "patterns": [
+    {
+      "regex": "Runtime\\.getRuntime\\(\\)\\.exec",
+      "severity": "high",
+      "reason": "Process execution API indicator"
+    },
+    {
+      "regex": "DexClassLoader|PathClassLoader",
+      "severity": "medium",
+      "reason": "Dynamic code loading indicator"
+    },
+    {
+      "regex": "getDeviceId|getImei|getSubscriberId",
+      "severity": "medium",
+      "reason": "Device identifier access indicator"
+    },
+    {
+      "regex": "AccessibilityService|BIND_ACCESSIBILITY_SERVICE",
+      "severity": "medium",
+      "reason": "Accessibility service indicator"
+    },
+    {
+      "regex": "Base64\\.decode|Cipher\\.getInstance",
+      "severity": "info",
+      "reason": "Encoding or cryptography API; context required"
+    },
+    {
+      "regex": "http[s]?://[^\\s\"'<>]+",
+      "severity": "info",
+      "reason": "Embedded URL"
+    },
+    {
+      "regex": "(?:\\d{1,3}\\.){3}\\d{1,3}",
+      "severity": "info",
+      "reason": "Embedded IPv4-like string"
+    }
+  ]
+}
