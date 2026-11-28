@@ -1,0 +1,15 @@
+services:
+  onlytotal:
+    build: .
+    container_name: onlytotal
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: 8080
+      MAX_UPLOAD_MB: 200
+      ONLINE_LOOKUPS: "true"
+      ADMIN_TOKEN: ${ADMIN_TOKEN:-change-this-token-before-public-use}
+    volumes:
+      - ./apps:/app/apps
+      - ./reports:/app/reports
